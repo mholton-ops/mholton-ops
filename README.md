@@ -4,7 +4,7 @@
 
 I've run a business, led engineering teams and built software and equipment myself. I like to start by spending time with the people doing the work. Seeing where a shipment stalls or why two sets of numbers disagree usually tells me more than a requirements document can.
 
-[Portfolio and ALIGN case study](https://haldn.com/mike) · [Résumé](https://haldn.com/documents/mike-holton-executive-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mike-holton/) · [Email](mailto:mike@haldn.com)
+[Portfolio and ALIGN case study](https://haldn.com/mike) · [Résumé](https://haldn.com/documents/mike-holton-executive-resume.pdf?v=VdX1EPSHFzxhDSzY8CijFsYP9p2SHdl3e9Rni2yxnTw) · [LinkedIn](https://www.linkedin.com/in/mike-holton/) · [Email](mailto:mike@haldn.com)
 
 ## Two projects you can explore
 
