@@ -1,60 +1,41 @@
 # Mike Holton
 
-**Founder-operator | Operating & technology executive | P&L, industrial & multi-site transformation**
+**Business operations, software and industrial automation**
 
-I lead technology-enabled operations where physical work, evidence, inventory, measurement, and financial outcomes must remain aligned. I bring 18+ years as a founder-operator, including 16 years leading M & H Technologies, a company I co-founded. I scaled the business to eight-figure annual revenue with full P&L accountability, directing operations, technology, commercial delivery, partnerships, and risk across precious-metals work spanning five countries.
+I've run a business, led engineering teams and built software and equipment myself. I like to start by spending time with the people doing the work. Seeing where a shipment stalls or why two sets of numbers disagree usually tells me more than a requirements document can.
 
-[Executive portfolio](https://haldn.com/mike) | [Public executive resume](https://haldn.com/documents/mike-holton-executive-resume.pdf) | [LinkedIn](https://www.linkedin.com/in/mike-holton/) | [Email](mailto:mike@haldn.com)
+[Portfolio and ALIGN case study](https://haldn.com/mike) · [Résumé](https://haldn.com/documents/mike-holton-executive-resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mike-holton/) · [Email](mailto:mike@haldn.com)
 
-## Current Work
+## Two projects you can explore
 
-**HALDN Co-Founder & Principal | 2025-Present**
+### [Deterministic Control System](https://github.com/mholton-ops/Deterministic-Control-System)
 
-At HALDN, I develop operational software and public-safe reference systems connecting workflow, evidence, inventory, and financial outcomes. Current work includes the [SignalDeck product family](https://signaldeck.net/), spanning notification and response routing, location, local AI, operational maps, and data systems.
+How do you pay a supplier when the material has already changed hands, the lab results arrive later and metal prices keep moving? Follow a transaction from intake to settlement, then trace how the system arrived at the payment. The README includes screenshots and a guided review.
 
-## Operating Evidence
+### [Distributed Ops Control Platform](https://github.com/mholton-ops/distributed-ops-control-platform)
 
-| Area | Scope or observed outcome |
-| --- | --- |
-| Operating leadership | Co-founded M & H Technologies and led day-to-day operations for 16 years with full P&L accountability while serving as primary architect behind ALIGN |
-| International scope | Precious-metals technology and operations work spanning five countries |
-| Platform scale | Hundreds of mobile endpoints, 100+ imaging and inventory stations, and multiple industrial controllers |
-| Evidence volume | Approximately 120,000 evidence images captured per week at peak |
-| Multi-site operations | 12-location enterprise modernization and workforce telemetry across 11 operating yards |
-| Workflow improvement | Material handling reduced from about 11 touches to about 2 in an ALIGN-controlled workflow |
-| Labor leverage | Roughly 40-60% fewer warehouse staff and 50-80% less manual accounting work in applicable workflows |
-| Operational resilience | Multi-site ransomware recovery from isolation through full operation in approximately 36 hours |
+What happens when two sites disagree about where an asset is? The demo shows how a team can work offline, reconnect and resolve conflicting records while preserving the original history.
 
-These figures are observed results from the documented operating environments, not generalized performance guarantees.
+Both projects use demonstration data. I built them to illustrate design decisions without sharing proprietary systems or customer information.
 
-## How I Lead
+## Where that experience comes from
 
-- Keep operating, technical, and financial consequences in one decision frame
-- Establish trusted operating state when physical execution and recorded state have drifted apart
-- Connect field evidence, custody, measurement, market value, payment, and audit history
-- Carry transformation from executive priority through policy, architecture, data, infrastructure, and physical equipment
+I led M & H Technologies for 16 years, with responsibility for profit and loss as the business grew to eight figures in annual revenue. Our precious-metals work spanned five countries. I worked with engineers, warehouse teams, laboratories, freight providers and accounting staff to build and operate ALIGN.
 
-## Public Engineering Proof
+- In the workflows we improved, warehouse staffing needs fell by about 40% and manual accounting work by about 50%.
+- One process required about 82% fewer material handling steps.
+- At peak volume, the system captured about 120,000 images per week across field and inventory operations.
 
-| Project | What it demonstrates |
-| --- | --- |
-| [Deterministic Control System](https://github.com/mholton-ops/Deterministic-Control-System) | Evidence-backed commands, deterministic application, distributed-state controls, divergence detection, settlement reconstruction, and operator workflows |
-| [Distributed Ops Control Platform](https://github.com/mholton-ops/distributed-ops-control-platform) | Append-only history, deterministic projections, idempotent replay, multi-site drift detection, and operator-owned reconciliation |
-| [SignalDeck](https://signaldeck.net/) | Current product delivery across notification and response routing, private AI, mapping, location, and operational data; see the product site for each product's current status |
+Earlier in my career, I helped rebuild a 12-by-6-foot industrial laser cutter and modernized technology across 12 business locations. I've also led recovery from a multi-site ransomware incident, restoring operations in about 36 hours.
 
-The two repositories are clean-room reference implementations. They demonstrate architecture and implementation style without publishing former employers' or customers' proprietary systems, data, or source code. SignalDeck includes live services alongside products in development or private testing, with those stages identified on its public site.
+## Current work and technical interests
 
-## Technical Range
+At HALDN I develop [SignalDeck](https://signaldeck.net/), including tools for routing notifications and coordinating responses. I also work with local and cloud AI models to automate repeatable tasks and assist software development.
 
-Executive leadership, operating strategy, technology strategy, partner coordination, C# / .NET, SQL Server, Java / Android, TypeScript, PostgreSQL, distributed systems, event-driven architecture, offline sync, data modeling, industrial controls, embedded systems, virtualization, networking, and cybersecurity recovery.
+My hands-on work includes C# and .NET, SQL Server, TypeScript, PostgreSQL, Android, embedded controllers, machine integration and software that keeps working when connectivity drops.
 
-## Leadership Opportunities
+## Opportunities
 
-- President, COO, or General Manager leadership in industrial, distributed, multi-site, or technology-enabled businesses
-- CTO/CIO or transformation leadership where architecture and operating accountability must remain connected
-- Operating-partner or portfolio-company roles requiring stabilization, control repair, and focused execution
-- Selected fixed-scope interim work connecting physical execution, recorded state, and financial outcome
+I'm open to running a business, leading a team, managing projects or contributing directly to software and industrial systems. I prefer work near Salem, Oregon, or remote work. I'd consider Portland with a manageable on-site schedule.
 
-I am available for permanent operating leadership roles and selected interim executive engagements. Remote, Salem/Portland, and southwest-Washington opportunities are preferred; travel is available.
-
-HALDN is a pre-revenue software and operating venture. For a permanent role, it can continue outside working hours or under other leadership, subject to the employer's conflict and intellectual-property policies.
+[Get in touch](mailto:mike@haldn.com)
